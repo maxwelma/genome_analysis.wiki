@@ -14,6 +14,10 @@ The results can be fount in the multiqc reports in: https://github.com/maxwelma/
 …
 
 ###  6.	File references
-The scripts used : 
+The scripts used: 
 RNA seq: https://github.com/maxwelma/genome_analysis/tree/main/scripts/q_control_rna
 WGS: https://github.com/maxwelma/genome_analysis/tree/main/scripts/q_control_wgs
+The input files used:
+RNA seq: /home/mama5390/genome_analysis/data/raw_data/rna_seq/sel3_SRR1719266.1.fastq.gz , sel3_SRR1719266.2.fastq.gz 
+RNA seq trimmed: /home/mama5390/genome_analysis/genome_analysis/out_files/trimmomatic_rna_seq/ sel3_SRR1719266_1P.fq.gz , sel3_SRR1719266_1U.fq.gz , sel3_SRR1719266_2P.fq.gz , sel3_SRR1719266_2U.fq.gz
+WGS: /home/mama5390/genome_analysis/data/raw_data/wgs/sel3_SRR5819794.trim*
