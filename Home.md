@@ -4,7 +4,7 @@ Welcome to the genome_analysis wiki!
 
 ...
 
-### Project Goal
+**Aim of the project**
 
 ...
 
