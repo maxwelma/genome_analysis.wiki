@@ -25,23 +25,3 @@ The paper that this project was based on was “Transcriptomic and epigenomic ch
 ### Github layout
 
 ...
-### Project method
-
-...
-
-### Results of project analysis
-
-...
-
-...
-
-**Aim of the project**
-
-...
-### Discussion
-
-...
-
-### Github layout
-
-...
