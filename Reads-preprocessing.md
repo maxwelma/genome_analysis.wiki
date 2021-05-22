@@ -29,4 +29,5 @@ When the quality of the trimmed data was compared to the untrimmed data using Fa
 https://github.com/maxwelma/genome_analysis/tree/main/scripts/trim_rna
 
 **The input files used:**
+
 ~/genome_analysis/data/raw_data/rna_seq/sel3_SRR1719266.1.fastq.gz , sel3_SRR1719266.2.fastq.gz
