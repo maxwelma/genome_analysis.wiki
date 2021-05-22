@@ -22,5 +22,10 @@ home/mama5390/genome_analysis/genome_analysis/out_files/assembled_genome_index_r
 ###  6.	File references
 **The scripts used:**
  
+https://github.com/maxwelma/genome_analysis/tree/main/scripts/star_alignment
 
 **The input files used:**
+
+home/mama5390/genome_analysis/data/raw_data/wgs/sel3_NW_015504249.fa
+/home/mama5390/genome_analysis/data/raw_data/rna_seq/trimmed/*.fastq.gz
+
