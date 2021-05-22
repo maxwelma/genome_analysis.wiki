@@ -7,9 +7,14 @@ The mapping was performed using STAR aligner. STAR is generally performed in two
 When all the raw reads have been processed the reads need to be aligned so that they correspond to a reference, this is called mapping. Here the RNA-seq reads were mapped to a genome index. The genome is indexed in order to make the mapping more computationally efficient. After mapping the reads to the genome index we are given information about where each read originates from on the genome which is information needed to perform the structural annotation and differential expression analysis (read counting).  
 
 ###  3.	Method
+STAR was run via Uppmax using two main commands, STAR –runMode genomeGenerate to create the genome index based on the reference genome file from additional data (the reference dataset was used instead of the assembled one from SOAPdenovo due to quality issues which are discussed under **Assembly evaluation**). The second command was used for the alignment step and performed file for file for all the trimmed reads from additional data. 
 
 ###  4.	Results
-The results can be found … in: 
+The results are the genome index and the BAM and SAM files that can be found in the following directories respectively: 
+
+home/mama5390/genome_analysis/genome_analysis/out_files/assembled_genome_index_ref
+/home/mama5390/genome_analysis/genome_analysis/out_files/star_alignment/new/bam/
+/home/mama5390/genome_analysis/genome_analysis/out_files/star_alignment/new/
 
 ###  5.	Discussion
 …
