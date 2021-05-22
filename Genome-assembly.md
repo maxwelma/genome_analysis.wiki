@@ -2,7 +2,7 @@
 
 The genome assembly was performed using the SOAPdenovo software. SOAPdenovo is a software used to assemble Illumina short read sequences into a complete genome. SOAPdenovo uses de Bruijn graph assembly, how this works is explained in _Why are de Bruijn graphs useful for genome assembly?_ (Compeau _et al._ 2011). Shortly it means that a candidate assembly is given by creating a graph that uses the k-mers (subsets of the reads if length k) as the nodes and the overlaps as edges and determining the path of the graph. The graph construction is done by first constructing hash tables of the k-mers for the reads in order to find read overlaps. After constructing the graph reads with errors will case “bulges” in the graph, giving faulty pahs. These bulges need to be removed to give the correct path, therefore the path with the highest number of reads corresponding to it is chosen as the correct alternative. The final Eulerian path through the graph gives the candidate assembly of the genome. 
 
-###  2.	Goal of analysise
+###  2.	Goal of analysis
 
 Genome assembly is done in order to have a complete genome to use as reference when doing RNA alignment and structural annotation. The goal is to combine the separate reads into one continuous sequence. 
 
