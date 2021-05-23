@@ -2,7 +2,8 @@
 The aim of the project is to explore what genes are involved in bat wing development by comparing expression levels in bats forelimbs and hind limbs and see what genes are expressed differently. This will be done by performing a genome assembly of illumina reads and rna_seq reads, using this data to perform a structural annotation to find information about the encoded genetic elements in the genome, and performing an expression analysis to compare expression levels. 
 
 ## Workflow of basic analysis
-![Untitled Diagram (2)](https://user-images.githubusercontent.com/61698250/119273815-ee629680-bc0c-11eb-9771-259193cb8e79.png)
+
+![Untitled Diagram (3)](https://user-images.githubusercontent.com/61698250/119273882-41d4e480-bc0d-11eb-852d-ec328c1cd356.png)
 
 The planned workflow of the project is as shown in this flowchart showing the different analysis and software for these aswell as in- and out data of these.
 
