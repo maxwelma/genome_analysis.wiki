@@ -18,7 +18,7 @@ https://github.com/maxwelma/genome_analysis/tree/main/out_files/job_MM_tux2sy_x_
 
 ###  5.	Discussion
 
-…
+The functional annotation was performed on the portion of the reference feature file that corresponded to scaffold 3. Since EggNOG-mapper was run on reference data it is unlikely that the results are bad or faulty. EggNOG found 95 genes and many of the genes in the results file were also present in the HTSeq output and many of the genes are placed in bat taxa or closely related taxa (such as rodent). This inidcates that the annotaiton was probably successful and finding genes in the genome.
 
 ###  6.	File references
 
