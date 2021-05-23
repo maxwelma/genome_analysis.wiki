@@ -8,7 +8,7 @@ The goal of the functional annotation is simply to get information about what in
 
 ###  3.	Method
 
-EggNOG-mapper was ran through the online interphase. In order to do that the gff file first had to be turned into genomic fasta sequence, this was done using the cufflinks gffread command on the part of the gff read corresponding to scaffold 3. The fasta file was then converted to protein sequence using EMBOSS Transeq online. It was ran using all six reading frames and the standard codon table. The resulting file was used as the imput in EggNOG-mapper which was ran using default settings.  
+EggNOG-mapper was run through the online interphase. In order to do that the gff file first had to be turned into genomic fasta sequence, this was done using the cufflinks gffread command on the part of the gff read corresponding to scaffold 3. The fasta file was then converted to protein sequence using EMBOSS Transeq online. It was run using all six reading frames and the standard codon table. The resulting file was used as the imput in EggNOG-mapper which was run using default settings.  
 
 ###  4.	Results
 
