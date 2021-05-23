@@ -12,7 +12,9 @@ The paper that this project was based on was “Transcriptomic and epigenomic ch
 
 ### Project method
 
-...
+![Untitled Diagram (3)](https://user-images.githubusercontent.com/61698250/119273882-41d4e480-bc0d-11eb-852d-ec328c1cd356.png)
+
+The steps of the project were done by performing the different analysis as they are showed in the flow chart above. The final step of the analysis was the differential expression analysis in DESeq2 from which the results in the following section have been acquired.   
 
 ### Results of project analysis
 
