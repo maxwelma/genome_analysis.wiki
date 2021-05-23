@@ -8,7 +8,7 @@ Genome assembly is done in order to have a complete genome to use as reference w
 
 ###  3.	Method
 
-SOAPdenovo was also ran through Uppmax on the trimmed wgs data. All files and their corresponding settings were specified in the config_file. The parameters for the different setting were defined based on the average insert size which in turn was based on the run information available on ncbi.
+SOAPdenovo also ran through Uppmax on the trimmed wgs data. All files and their corresponding settings were specified in the config_file. The parameters for the different setting were defined based on the average insert size which in turn was based on the run information available on ncbi.
 
 ###  4.	Results
 
