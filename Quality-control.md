@@ -11,7 +11,8 @@ FastQC was performed by loading module “FastQC” and running the command “f
 The results can be fount in the multiqc reports in: https://github.com/maxwelma/genome_analysis/tree/main/out_files
 
 ###  5.	Discussion
-…
+
+The MultiQC reports showed that the WGS data was of an overall good quality, this was expected since it had already been trimmed. When the quality of the trimmed RNA data was compared to the untrimmed data using FastQC there was no clear improvement of quality in the reads to be seen in the MultiQC report. This indicates either that the raw RNA reads were of high enough quality before trimming or that somehow the trimming failed in improving read quality. According to the MultiQC report the original reads already had an acceptable overall sequence quality and a low adapter content which indicates that the raw data was already good. The trimmed data also has an overall high sequence quality and low adapter content. If the results are due to the trimming not working properly this might be due to some of the setting using parameters not appropriate for this case, such as too low quality thresholds.
 
 ###  6.	File references
 **The scripts used:**
