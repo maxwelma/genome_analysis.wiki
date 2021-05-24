@@ -28,7 +28,9 @@ The results from each separate step of the pipeline are presented and discuss in
 
 ![pca_deceq2](https://user-images.githubusercontent.com/61698250/119322616-10e0c800-bc7e-11eb-82a3-7202a06fa02a.png)
 
-![genes_table](https://user-images.githubusercontent.com/61698250/119326248-fc063380-bc81-11eb-982c-db1a4062abc3.png)
+![genes_table-1](https://user-images.githubusercontent.com/61698250/119326623-5f906100-bc82-11eb-99e0-d9de5f1579a7.png)
+![genes_table-3](https://user-images.githubusercontent.com/61698250/119326630-628b5180-bc82-11eb-9cb1-8aa77b55849e.png)
+![genes_table-2](https://user-images.githubusercontent.com/61698250/119326639-64edab80-bc82-11eb-8f67-59ce43e555f4.png)
 
 ### Discussion
 
