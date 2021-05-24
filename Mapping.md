@@ -17,7 +17,8 @@ home/mama5390/genome_analysis/genome_analysis/out_files/assembled_genome_index_r
 /home/mama5390/genome_analysis/genome_analysis/out_files/star_alignment/new/
 
 ###  5.	Discussion
-…
+
+The results consist of one SAM/BAM type file corresponding to each input file. There was no quality control of the STAR outputs so it was assumed that the mapping had succeeded. Since the steps following STAR that implemented the BAM and SAM output files succeeded it is unlikely that STAR produced faulty outputs. 
 
 ###  6.	File references
 **The scripts used:**
