@@ -22,13 +22,13 @@ The steps of the project were done by performing the different analysis as they 
 
 The results from each separate step of the pipeline are presented and discuss in their corresponding sections. The following are the results from the final step of the pipeline, the differential expression analysis.
 
-<img src="https://user-images.githubusercontent.com/61698250/119322532-00305200-bc7e-11eb-8df1-7dff6b015f60.png" width="500">
+<img src="https://user-images.githubusercontent.com/61698250/119322532-00305200-bc7e-11eb-8df1-7dff6b015f60.png" width="700">
 
-<img src="https://user-images.githubusercontent.com/61698250/119322198-b6476c00-bc7d-11eb-9f86-950c3ffc243d.png" width="500">
+<img src="https://user-images.githubusercontent.com/61698250/119322198-b6476c00-bc7d-11eb-9f86-950c3ffc243d.png" width="700">
 
-<img src="https://user-images.githubusercontent.com/61698250/119322616-10e0c800-bc7e-11eb-82a3-7202a06fa02a.png" width="500">
+<img src="https://user-images.githubusercontent.com/61698250/119322616-10e0c800-bc7e-11eb-82a3-7202a06fa02a.png" width="700">
 
-<img src="https://user-images.githubusercontent.com/61698250/119327346-299fac80-bc83-11eb-8cb6-9414fe04c51f.png" width="500">
+<img src="https://user-images.githubusercontent.com/61698250/119327346-299fac80-bc83-11eb-8cb6-9414fe04c51f.png" width="700">
 
 ### Discussion
 
