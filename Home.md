@@ -48,7 +48,3 @@ The other gene mentioned in the paper was PITX1. It is said to be one of the gen
 Apart from the two genes that are also mentioned in the paper 10 more genes were identified as significant. Out of these 3 where identified as pseudogenes (LOC107525405, LOC107525410, LOC107525427), one did not have an identified function (LOC107525399), and 2 were discarded as being irrelevant to limb formation mechanisms (SEC24A, PPP2CA). That leaves 4 genes that might be involved in limb differentiation. These are ZCCHC10, UBE2B, TGFBI, and AFF4. All of these genes are somehow involved in transcription or growth, mechanisms that are relevant to limb formation but may not be directly associated with limb differentiation.     
 
 In conclusion the pipeline was successful in finding some genes that are differentially expressed between the different limbs and some that also seem to be relevant to limb differentiation. Since only a portion of the genome was used to perform the analysis only a few genes out of all that are mentioned in the paper were identified. 
-
-### Github layout
-
-...
