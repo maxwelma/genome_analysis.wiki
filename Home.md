@@ -10,7 +10,7 @@ The aim of this project was to develop an understanding of how bioinformatics ca
 
 **Paper**
 
-The paper that this project was based on was “Transcriptomic and epigenomic characterization of the developing bat wing” by Eckalbar et al. This paper aims to research the genetic determinants involved in the formation of wings in bats. They did this by studying the differences in embryonic development between hindlimb and forelimb of bats to locate what pathways are involved in driving wing formation. The study was conducted on the bat species Miniopterus natalensis for which a genome was generated and on which RNA-seq and ChIP-seq analyses where performed.  
+The paper that this project was based on was “Transcriptomic and epigenomic characterization of the developing bat wing” by Eckalbar et al. This paper aims to research the genetic determinants involved in the formation of wings in bats. They did this by studying the differences in embryonic development between hindlimb and forelimb of bats to locate what pathways are involved in driving wing formation. The study was conducted on the bat species Miniopterus natalensis for which a genome was generated and on which RNA-seq and ChIP-seq analyses where performed (Eckalbar _et al._ 2016). In this project the steps in this paper leading up to the RNA-seq differential analysis were recreated. 
 
 ### Project method
 
