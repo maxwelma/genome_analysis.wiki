@@ -24,7 +24,10 @@ The results from each separate step of the pipeline are presented and discuss in
 
 <img src="https://user-images.githubusercontent.com/61698250/119322532-00305200-bc7e-11eb-8df1-7dff6b015f60.png" width="700" class="center">
 
+Fig 1. MA-plot of all genes and their log fold change with applied effect size shrinkage. The blue dots represent the significant genes.
+
 <img src="https://user-images.githubusercontent.com/61698250/119322198-b6476c00-bc7d-11eb-9f86-950c3ffc243d.png" width="700" class="center">
+
 
 <img src="https://user-images.githubusercontent.com/61698250/119322616-10e0c800-bc7e-11eb-82a3-7202a06fa02a.png" width="900" class="center">
 
