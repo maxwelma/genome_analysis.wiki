@@ -20,8 +20,7 @@ The steps of the project were done by performing the different analysis as they 
 
 ### Results of project analysis
 
-...
-
+The results from each separate step of the pipeline are presented and discuss in their corresponding sections. The following are the results from the final step of the pipeline, the differential expression analysis.
 
 ### Discussion
 
