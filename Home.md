@@ -26,12 +26,11 @@ The results from each separate step of the pipeline are presented and discuss in
 
 Fig 1. MA-plot of all genes and their log fold change with applied effect size shrinkage. The blue dots represent the significant genes.
 
-
 <img src="https://user-images.githubusercontent.com/61698250/119322198-b6476c00-bc7d-11eb-9f86-950c3ffc243d.png" width="700" class="center">
 
 Fig 2. Heatmap showing up/down regulation of significant genes (p<0.05) for each sample. 
 
-<img src="https://user-images.githubusercontent.com/61698250/119322616-10e0c800-bc7e-11eb-82a3-7202a06fa02a.png" width="900" class="center">
+<img src="https://user-images.githubusercontent.com/61698250/119332635-26a7ba80-bc89-11eb-9e52-4abcab2ac56f.png" width="900" class="center">
 
 Fig 3. PCA of samples with hindlimb and forelimb clusters.
 
