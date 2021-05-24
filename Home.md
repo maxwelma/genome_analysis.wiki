@@ -26,9 +26,9 @@ The results from each separate step of the pipeline are presented and discuss in
 
 <img src="https://user-images.githubusercontent.com/61698250/119322198-b6476c00-bc7d-11eb-9f86-950c3ffc243d.png" width="700">
 
-<img src="https://user-images.githubusercontent.com/61698250/119322616-10e0c800-bc7e-11eb-82a3-7202a06fa02a.png" width="700">
+<img src="https://user-images.githubusercontent.com/61698250/119322616-10e0c800-bc7e-11eb-82a3-7202a06fa02a.png" width="900">
 
-<img src="https://user-images.githubusercontent.com/61698250/119327346-299fac80-bc83-11eb-8cb6-9414fe04c51f.png" width="700">
+<img src="https://user-images.githubusercontent.com/61698250/119327346-299fac80-bc83-11eb-8cb6-9414fe04c51f.png" width="600">
 
 ### Discussion
 
