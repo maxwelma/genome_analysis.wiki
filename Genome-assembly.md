@@ -16,7 +16,8 @@ The resulting assembly files can be found in:
 /home/mama5390/genome_analysis/genome_analysis/out_files/assemble_wgs/
 
 ###  5.	Discussion
-…
+
+The resulting file from the assembly includes a high amount of contigs, this is discussed further in the section assembly evaluation. This indicates that something has failed during the assembly since the genome is still very fragmented. It is possible that these failures are due to some issues with the settings in the config file or that too small contigs were included in the assembly. The outputted sequence also includes alot of 'N' indicating that alot of gaps have been introduced into the genome that might need to be closed. Due to time limitations the following steps in the pipeline used the reference genome but issues might have been solvable by for example gap closing.
 
 ###  6.	File references
 **The scripts used:
