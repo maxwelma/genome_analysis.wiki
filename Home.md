@@ -21,6 +21,8 @@ The steps of the project were done by performing the different analysis as they 
 ### Results of project analysis
 
 The results from each separate step of the pipeline are presented and discuss in their corresponding sections. The following are the results from the final step of the pipeline, the differential expression analysis.
+![Heatmap showing the up/down regulation of the different genes in the 4 samples.](![heatmap_significant_results_deseq2](https://user-images.githubusercontent.com/61698250/119322198-b6476c00-bc7d-11eb-9f86-950c3ffc243d.png))
+
 
 ### Discussion
 
