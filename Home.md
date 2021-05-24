@@ -28,6 +28,8 @@ The results from each separate step of the pipeline are presented and discuss in
 
 ![pca_deceq2](https://user-images.githubusercontent.com/61698250/119322616-10e0c800-bc7e-11eb-82a3-7202a06fa02a.png)
 
+[genes_table.pdf](https://github.com/maxwelma/genome_analysis/files/6531175/genes_table.pdf)
+
 
 ### Discussion
 
